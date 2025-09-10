@@ -145,7 +145,7 @@ curl -X PUT http://localhost:8080/api/configurations/qwertyuiop \
 
 ## Author
 
-**Your Name**
+**Vimal Bhoutekar**
 - Backend: Node.js Express
 - Frontend: React.js
 
