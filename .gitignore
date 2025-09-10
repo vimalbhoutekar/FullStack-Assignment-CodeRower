@@ -22,6 +22,9 @@ yarn-error.log*
 *.swo
 *~
 
+# GitHub specific files (not needed for submission)
+.github/
+
 # OS generated files
 .DS_Store
 .DS_Store?
